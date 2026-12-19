@@ -1,0 +1,13 @@
+# Raw data (large, and belongs to Kaggle/RetailRocket)
+events.csv
+*.csv.zip
+data/
+
+# Python / Jupyter
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
